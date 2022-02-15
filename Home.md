@@ -1,9 +1,4 @@
-# Welcome to the dart wiki!
+# Welcome to the Tickety wiki!
 
-This project structure will be based off of [Etsy].
+Tickety is a project inspired by GitHub kanban board. Tickety is a project kanban board where you can create a project, create multiple kanban board for a project, invite team member to contribute, and assign task to team members.
 
-dart, stands for digital art, is a project inspired by [Etsy]. dart is a digital artwork buy/sell/sharing platform that allows users to
-sell their own digital artwork, purchase any listed artwork, and review any purchased artwork.
-
-
-[Etsy]: https://www.etsy.com/
