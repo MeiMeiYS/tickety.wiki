@@ -56,8 +56,12 @@
 | content          | string(2200)| not null                  |
 | task_index       | integer     | not null                  |
 | color_code       | string(6)   |                           |
+| creator_id       | integer     | not null, fk              |
+| edit_by_id       | integer     | fk                        |
+| assign_to_id     | integer     | fk                        |
 
 * column_id references `columns` table
+* creator_id, edit_by_id, and assign_to_id references `users` table
 
 
 ## `members`
