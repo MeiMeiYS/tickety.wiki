@@ -8,6 +8,7 @@
 | username         | string(30)  | not null, unique          |
 | name             | string(100) | not null                  |
 | email            | string(320) | not null, unique          |
+| title            | string(100) |                           |
 | avatar_url       | string(600) |                           |
 | hashed_password  | string(255) | not null                  |
 
