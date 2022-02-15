@@ -90,6 +90,6 @@
 | id               | integer     | not null, primary key     |
 | recipient_id     | integer     | not null, fk              |
 | content          | string(100) | not null                  |
-| read             | boolean     | default(false)            |
+| read             | boolean     | not null, default(false)  |
 
 * recipient_id references `users` table
