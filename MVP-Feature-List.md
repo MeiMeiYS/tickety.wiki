@@ -10,7 +10,7 @@ Tickety is a project inspired by GitHub kanban board. Tickety is a project kanba
 
 ## 2. Hosting on Heroku
 
-## 3. Create project, edit project, delete project, and view project
+## 3. Create, edit, delete, and view project
 * Logged in users can create a project and become a project owner. 
 * Project owner and project members can edit their own project.
 * Project owner can delete their own project.  
