@@ -32,6 +32,7 @@
 | project_id       | integer     | not null, fk              |
 | name             | string(100) | not null                  |
 | description      | string(2200)|                           |
+| archive          | boolean     | default(false)            |
 
 * project_id references `projects` table
 
